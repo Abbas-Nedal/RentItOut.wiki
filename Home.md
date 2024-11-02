@@ -7,6 +7,10 @@
 - **Purpose:** *RentItOut* is focused on making items like tools, electronics, and party supplies available for rent, reducing the need for users to buy products for occasional use.
 
 ## Table of Contents
-- [Project Overview](#project_overview)
-- [Technologies Used](#technologies-used)
-- [Features](#features)
+- [Project Overview](Project-Overview)
+- [Technologies Used](Technologies-Used)
+- [Features](Features)
+- [API Endpoints Implementation](API-Endpoints-Implementation)
+- [User Authentication and Authorization](User-Authentication-and-Authorization)
+- [Data Validation for User Creation and Updates](Data-Validation-for-User-Creation-and-Updates)
+- [Email Notifications](Email-Notifications)
