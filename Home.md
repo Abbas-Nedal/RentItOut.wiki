@@ -14,6 +14,6 @@
 - [Review API Endpoints Implementation](review-api-endpoints-implementation)
 - [Logistics API Endpoints Implementation](logistics-api-endpoints-implementation)
 - [User Authentication and Authorization](User-Authentication-and-Authorization)
-- [UML Diagram](UML Diagram)
+- [UML Diagram](UML-Diagram)
 - [Data Validation for User Creation and Updates](Data-Validation-for-User-Creation-and-Updates)
 - [Email Notifications](Email-Notifications)
