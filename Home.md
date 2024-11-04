@@ -11,6 +11,8 @@
 - [Technologies Used](Technologies-Used)
 - [Features](Features)
 - [User API Endpoints Implementation](User-API-Endpoints-Implementation)
+- [Review API Endpoints Implementation](#review-api-endpoints-implementation)
+- [Logistics API Endpoints Implementation](#logistics-api-endpoints-implementation)
 - [User Authentication and Authorization](User-Authentication-and-Authorization)
 - [Data Validation for User Creation and Updates](Data-Validation-for-User-Creation-and-Updates)
 - [Email Notifications](Email-Notifications)
