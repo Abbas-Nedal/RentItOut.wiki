@@ -2,7 +2,7 @@
 
 ### Project Overview
 - [Home / Overview](Home)
-- [Features Overview](Features-Overview)
+- [Features Overview](Features)
 
 ### API Documentation
 - [API Overview](API-Overview)
