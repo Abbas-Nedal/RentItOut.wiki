@@ -9,7 +9,7 @@
 - [Endpoints](Endpoints)
   - [Item Endpoints](Item)
   - [User Endpoints](User-API-Endpoints-Implementation)
-  - [Rental Endpoints](RentItOut-API-Documentation)
+  - [Rental Endpoints](Rental-API)
   - [Payment Endpoints](Paymnet-API-documentation)
   - [Review Endpoints](review-api-endpoints-implementation)
   - [Logistics Endpoints](logistics-api-endpoints-implementation)
