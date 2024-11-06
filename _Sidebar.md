@@ -14,16 +14,16 @@
   - [Review Endpoints](review-api-endpoints-implementation)
   - [Logistics Endpoints](logistics-api-endpoints-implementation)
 - [Authentication](User-Authentication-and-Authorization)
+
 - [User Creation Valditaion](Data-Validation-for-User-Creation-and-Updates)
+- [Email Notifications](Email-Notifications)
+
 ### User Guides
-- [Getting Started](Getting-Started)
-- [Listing an Item](Listing-an-Item)
-- [Renting an Item](Renting-an-Item)
-- [Account Management](Account-Management)
+- [User Flow](User-Flow)
 
 ### Technical Details
 - [Technical Architecture](Technical-Architecture)
-- [Database Schema](Database-Schema)
+- [Database Schema](UML-Diagram)
 - [External API Integrations](External-API-Integrations)
 
 ### Roadmap & Contributions
