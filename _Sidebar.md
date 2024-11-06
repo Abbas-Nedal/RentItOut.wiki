@@ -8,12 +8,12 @@
 - [API Overview](API-Overview)
 - [Endpoints](Endpoints)
   - [Item Endpoints](Item)
-  - [User Endpoints](User-Endpoints)
-  - [Rental Endpoints](Rental-Endpoints)
-  - [Payment Endpoints](Rental-Endpoints)
-  - [Listing Endpoints](Listing-Endpoints)
+  - [User Endpoints](User API Endpoints Implementation)
+  - [Rental Endpoints](Rental API)
+  - [Payment Endpoints](Paymnet API documentation)
+  - [Review Endpoints](review api endpoints implementation)
   - [Logistics Endpoints](Logistics-Endpoints)
-- [Authentication](Authentication)
+- [Authentication](User Authentication and Authorization)
 
 ### User Guides
 - [Getting Started](Getting-Started)
