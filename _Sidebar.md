@@ -1,7 +1,7 @@
 # RentItOut Documentation
 
 ### Project Overview
-- [Home / Overview](Home-Overview)
+- [Home / Overview](Home)
 - [Features Overview](Features-Overview)
 
 ### API Documentation
