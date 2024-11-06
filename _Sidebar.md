@@ -15,9 +15,6 @@
   - [Logistics Endpoints](logistics-api-endpoints-implementation)
 - [Authentication](User-Authentication-and-Authorization)
 
-- [User Creation Valditaion](Data-Validation-for-User-Creation-and-Updates)
-- [Email Notifications](Email-Notifications)
-
 ### User Guides
 - [User Flow](User-Flow)
 
@@ -25,8 +22,5 @@
 - [Technical Architecture](Technical-Architecture)
 - [Database Schema](UML-Diagram)
 - [External API Integrations](External-API-Integrations)
-
-### Roadmap & Contributions
-- [Project Roadmap](Project-Roadmap)
-- [Contribution Guidelines](Contribution-Guidelines)
-- [Testing Strategy](Testing-Strategy)
+- [User Creation Valditaion](Data-Validation-for-User-Creation-and-Updates)
+- [Email Notifications](Email-Notifications)
