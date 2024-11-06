@@ -68,5 +68,5 @@ To get started with RentItOut API locally, follow these steps:
    ```
 4. **Access API Documentation**:
    ```
-   link()
+   See documentation: http://localhost:3000/api-docs
    ```
