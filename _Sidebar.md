@@ -8,8 +8,7 @@
 - [API Overview](API-Overview)
 - [Endpoints](Endpoints)
   - [Item Endpoints](Item)
-  - [User Endpoints](API Endpoints Implementation
-)
+  - [User Endpoints](User-API-Endpoints-Implementation)
   - [Rental Endpoints](RentItOut API Documentation)
   - [Payment Endpoints](Paymnet API documentation)
   - [Review Endpoints](review api endpoints implementation)
