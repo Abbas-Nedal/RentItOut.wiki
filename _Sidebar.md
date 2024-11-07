@@ -16,7 +16,7 @@
 - [Authentication](User-Authentication-and-Authorization)
 
 ### User Guides
-- [User Flow](User-Flow)
+- [User Flow](User-Flow-for-Rental-‐-Payment-process)
 
 ### Technical Details
 - [Technical Architecture](Technical-Architecture)
